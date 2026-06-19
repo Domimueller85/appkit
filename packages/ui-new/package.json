@@ -34,7 +34,7 @@
     "eslint-plugin-wc": "2.2.1",
     "react": "19.0.0",
     "react-dom": "19.0.0",
-    "vitest": "2.1.9"
+    "vitest": "3.2.6"
   },
   "author": "Reown (https://discord.gg/reown)",
   "license": "Apache-2.0",
